@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Uploaded runtime files
+01-flask-file-upload/uploads/*
+!01-flask-file-upload/uploads/.gitkeep
+
+# Environment variables
+.env
+
+# Editor files
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
